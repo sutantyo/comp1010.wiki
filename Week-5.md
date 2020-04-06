@@ -75,13 +75,66 @@ In the general scheme of things, they don't matter that much unless you're into 
 To me **objects** and **instances** are the same thing, however, for COMP1010, you have to use and understand
 what an instance is (instance of a class, instance variables). 
 
-You may also come across the term **attribute** later on. 
+Another lingo you need to know is **methods** as opposed to **functions**. Again, these two are pretty much 
+the same, although the term method is often used to describe a function of a class. 
+You may also come across the term **attribute** later on, which roughly means the variable of a class. 
 
-### Constructors
 
-
-
+## More advanced topics:
 
 ### The keyword `this`
 
-Hopefully by now you can treat any class you have defined as just another type in Java, so you can treat any **instance of a class** as just a **variable of a type**.
+Hopefully by now you can treat any class you have defined as just another type in Java, so you can treat any **instance of a class** as just a **variable of a type**. The keyword **this** is a bit tricky. One way 
+for you to understand is, the word **this** is used to refer to oneself within the class. 
+
+I mean, if you're inside another class, and use a rectangle, for example, then you can do
+```
+  Rectangle a = new Rectangle(a,b);
+  a.computeArea();
+  a.length;
+  a.width;
+```
+You are using the variable a to refer to that rectangle. However, if you're actually writing the code
+for the class Rectangle, how do you refer to yourself?
+
+Question 4 is probably one of the most important question for this week. Let me give you this challenge: 
+instead of returning 
+
+### Getters and Setters
+
+I'm not going to talk about these, but you should know what they are, and why they are used (go see the lectures!)
+
+### Question 7
+
+
+
+### Constructors 
+
+To create an object, you must provide a method that tells you how to create that object. If you do not
+provide this method, then Java will just construct an empty constructor for you. The basic example should be
+enough, e.g. for a Rectangle class, we have a **parameterised constructor**:
+```
+ public Rectangle(int w, int h){
+   width = Math.abs(w);
+   height = Math.abs(h);
+ }
+```
+You can also create a default constructor, that is, a constructor with no parameter:
+```
+ public Rectangle(){
+   // umm, what should I do???
+ }
+```
+
+One feature in Java is that, if you only declare a parameterised constructor, then you will not be able to
+create an object without giving it the parameters. Basically, you are telling Java, if anyone wants to make
+an object of this class, then they better give me some parameters, or else just ignore them. 
+Java won't magically make a default constructor for you.
+
+You can also have different constructors with different parameters, e.g.
+```
+  public Rectangle(int side) {
+    width = Math.abs(side);
+    height = Math.abs(side);
+  }
+```
