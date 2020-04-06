@@ -132,7 +132,9 @@ So, you should never write something like
 ### Question 4 (discussed in class)
 
 Question 4 is probably one of the most important question for this week. Please give it a go. You can find
-the answer in the lecture notes.
+the answer in the lecture notes. You need to understand the difference between **calling object** and 
+**parameter object** (and if you're feeling snarky, go ask Gaurav, why aren't they called 'calling instance' and
+'parameter instance').
 
 ### Question 7 (discussed in class)
 
