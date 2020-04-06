@@ -8,6 +8,7 @@ Do you actually need classes to code something? If you don't, then why do we bot
 
 At the very basic level, you can think of classes as a way to group variables together, often because they represent an object in real life, e.g. a rectangle, a circle, a triangle. Later on they decided that maybe it's a good idea to also group together functions that should only work for these objects.
 
+Examples:
 ```
 public class LifeWithoutClasses {
 
@@ -32,6 +33,21 @@ public class LifeWithoutClasses {
 	public static double computeAreaTriangle(double base, double height) {
 		return 0.5 * base * height;
 	}	
+}
+```
+
+```
+public class LifeWithClasses {
+
+	public static void main(String[] args) {
+		
+		Rectangle a = new Rectangle(3,7);
+		Rectangle b = new Rectangle(4,8);
+		
+		Cube c = new Cube(1,2,3);
+	
+		Triangle d = new Triangle(10,5);
+	}
 }
 ```
 
