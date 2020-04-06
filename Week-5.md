@@ -116,10 +116,27 @@ You can also have different constructors with different parameters, e.g.
 
 I'm not going to talk about these, but you should know what they are, and why they are used (go see the lectures!)
 
-### Question 4
+### References
 
-Question 4 is probably one of the most important question for this week. 
+I have also discussed references in depth for a couple of weeks now (remember how I mention that arrays are just
+references). Every object of a class behaves similar to an array, in that, you store the value of the reference (the address, the location, etc) in the variable, and NOT the actual object. 
 
+So, you should never write something like
+```
+  Rectangle a = new Rectangle(3,3);
+  Rectangle b = new Rectangle(3,3);
+
+  System.out.println(a == b);
+```
+
+### Question 4 (discussed in class)
+
+Question 4 is probably one of the most important question for this week. Please give it a go. You can find
+the answer in the lecture notes.
+
+### Question 7 (discussed in class)
+
+Question 7 is also important. Please understand that you have an array of references.
 
 ## More advanced topics:
 
@@ -148,5 +165,7 @@ Here is an advanced use of this:
 ```
 I will discuss this in class.
 
+### Passing instances of a class between methods
 
+Something we can discuss if there is time. 
 
