@@ -2,7 +2,7 @@ Here is a summary of what I discussed during the workshop, assuming I had time t
 
 Please note that the most important thing for you to do is to follow the lectures provided by Gaurav, because he would definitely have covered these materials. I am only repeating them, and in doing so, I won't be repeating the basics principle. These materials are here to hopefully reinforce what you already know.
 
-As an aside, I enjoy playing computer games, and in RPG games, you may have different classes to choose from, and you make a character of that class. Conceptually, that is how I see classes. I am an object of that class. I may be a rogue, or a paladin, or wizard. All rogues can do similar things, so can all paladins, they all have something in common within a class, but all characters made of that class are different. If you have played computer games, then you should understand what classes are already.
+As an aside, I enjoyed playing computer games in the past, in particular with RPG games. If you have experience with these kind of games, you know you can have different classes to choose from and then make a character of that class. Conceptually, that is how I see classes. I am an object of that class. I may be a rogue, or a paladin, or wizard. All rogues can do similar things, so can all paladins, they all have something in common within a class, but all characters made of that class are different. If you have played computer games, then you should understand what classes are already.
 
 ### Why classes?
 
