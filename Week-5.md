@@ -60,14 +60,22 @@ h[0].getElementsByTagName('a')
 document.URL
 ```
 
- 
-
-
+Here are some advantages of using classes, which will not be obvious to you in your early career:
+1. Easier to find mistakes (because your code is separate into smaller components)
+2. You can hide code, or even variables
+3. You can reuse code (at least you can reuse variable and function names)
 
 ### Object or instance?
 
+Gaurav should be disciplined enough to always use the word **instance** instead of **object**. 
+One question you should ask is, if Java is an Object Oriented Programming Language (hopefully that is not
+news to you), then why are they using 'instance' instead of 'object'?
 
+In the general scheme of things, they don't matter that much unless you're into computer philosophy. 
+To me **objects** and **instances** are the same thing, however, for COMP1010, you have to use and understand
+what an instance is (instance of a class, instance variables). 
 
+You may also come across the term **attribute** later on. 
 
 ### Constructors
 
