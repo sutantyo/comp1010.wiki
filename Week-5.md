@@ -2,6 +2,8 @@ Here is a summary of what I discussed during the workshop, assuming I had time t
 
 Please note that the most important thing for you to do is to follow the lectures provided by Gaurav, because he would definitely have covered these materials. I am only repeating them, and in doing so, I won't be repeating the basics principle. These materials are here to hopefully reinforce what you already know.
 
+As an aside, I enjoy playing computer games, and in RPG games, you may have different classes to choose from, and you make a character of that class. Conceptually, that is how I see classes. I am an object of that class. I may be a rogue, or a paladin, or wizard. All rogues can do similar things, so can all paladins, they all have something in common within a class, but all characters made of that class are different. If you have played computer games, then you should understand what classes are already.
+
 ### Why classes?
 
 Do you actually need classes to code something? If you don't, then why do we bother with classes? In order to appreciate classes, you have to understand why we use it, otherwise, it will never make sense. 
@@ -79,35 +81,6 @@ Another lingo you need to know is **methods** as opposed to **functions**. Again
 the same, although the term method is often used to describe a function of a class. 
 You may also come across the term **attribute** later on, which roughly means the variable of a class. 
 
-
-## More advanced topics:
-
-### The keyword `this`
-
-Hopefully by now you can treat any class you have defined as just another type in Java, so you can treat any **instance of a class** as just a **variable of a type**. The keyword **this** is a bit tricky. One way 
-for you to understand is, the word **this** is used to refer to oneself within the class. 
-
-I mean, if you're inside another class, and use a rectangle, for example, then you can do
-```
-  Rectangle a = new Rectangle(a,b);
-  a.computeArea();
-  a.length;
-  a.width;
-```
-You are using the variable a to refer to that rectangle. However, if you're actually writing the code
-for the class Rectangle, how do you refer to yourself?
-
-Question 4 is probably one of the most important question for this week. Let me give you this challenge: 
-instead of returning 
-
-### Getters and Setters
-
-I'm not going to talk about these, but you should know what they are, and why they are used (go see the lectures!)
-
-### Question 7
-
-
-
 ### Constructors 
 
 To create an object, you must provide a method that tells you how to create that object. If you do not
@@ -138,3 +111,42 @@ You can also have different constructors with different parameters, e.g.
     height = Math.abs(side);
   }
 ```
+
+### Getters and Setters
+
+I'm not going to talk about these, but you should know what they are, and why they are used (go see the lectures!)
+
+### Question 4
+
+Question 4 is probably one of the most important question for this week. 
+
+
+## More advanced topics:
+
+### The keyword `this`
+
+Hopefully by now you can treat any class you have defined as just another type in Java, so you can treat any **instance of a class** as just a **variable of a type**. The keyword **this** is a bit tricky. One way 
+for you to understand is, the word **this** is used to refer to oneself within the class. 
+
+I mean, if you're inside another class, and use a rectangle, for example, then you can do
+```
+  Rectangle a = new Rectangle(a,b);
+  a.computeArea();
+  a.length;
+  a.width;
+```
+You are using the variable a to refer to that rectangle. 
+
+However, if you're actually the object of the Rectangle class, you have access to the whole code. So, how
+do you refer to yourself? This is the use for the keyword **this**, and you can see it being used in Question 4.
+
+Here is an advanced use of this:
+```
+  public Rectangle(int side) {
+    this(side,side);  
+  }
+```
+I will discuss this in class.
+
+
+
