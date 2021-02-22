@@ -1,4 +1,12 @@
-### Coding Exercises. 
+### Goal of the Week:
+
+1. Get Eclipse up and running
+2. Revise COMP1000 material (variables, loops, functions, arrays)
+3. Resources
+  - test
+  - two
+
+### Coding Exercises
 
 In this unit, you are expected to code, and learning how to code is like learning a new language,
 so the best way to learn coding is by doing it, a lot. 
