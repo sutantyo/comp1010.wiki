@@ -1,11 +1,22 @@
 ### Goal of the Week:
 
-1. Get Eclipse up and running
+1. Get Eclipse up and running (Install Java JDK)
 2. Revise COMP1000 material (variables, loops, functions, arrays)
 3. Resources
     - Workshop material: https://github.com/gaurav1780/comp1010practicalClassMaterial
     - Lecture notes: https://software-technology.herokuapp.com/programming/transition_to_java.html
     - COMP1000 revision: https://github.com/comp1010mq/comp1000_to_comp1010_transition_workshops
+
+### Your First Java Program
+
+Once Eclipse is installed, you can create a new project by choosing
+```
+File -> New ->  Java Project
+```
+Give it any name you want, click `Finish`, but when a new window pops us asking you to create
+a module, click on *Don't Create*.
+Here is a simple program that you can copy and paste into Eclipse
+
 
 ### Coding Exercises
 
@@ -43,6 +54,9 @@ what is the value of `i`? If I just print it out, what happens?
 Eclipse is nice enough to let you know if you try to use a variable 
 Java is nice enough to assign the value 0 when you declare an integer (or 0.0 for a float), but this is 
 not something you can assume in other languages. 
+
+Here is another question: let's say that you assign 5 into `i` as before. Is it possible for you
+to set `i` to nothing? What is nothing anyway?
 
 
 
