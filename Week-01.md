@@ -14,9 +14,15 @@ Once Eclipse is installed, you can create a new project by choosing
 File -> New ->  Java Project
 ```
 Give it any name you want, click `Finish`, but when a new window pops us asking you to create
-a module, click on *Don't Create*.
-Here is a simple program that you can copy and paste into Eclipse
-
+a module, click on **Don't Create**. Once the project is created, right-click on it, then choose
+`New -> Class`. Give it a name, e.g. Test, and you should open an editor window with 
+```
+public class Test {
+  public static void main(String[] args){
+    System.out.println("Hello World!");
+  }
+}
+```
 
 ### Coding Exercises
 
