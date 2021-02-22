@@ -24,13 +24,6 @@ public class Test {
 }
 ```
 
-### Coding Exercises
-
-In this unit, you are expected to code, and learning how to code is like learning a new language,
-so the best way to learn coding is by doing it, a lot. 
-The practice package should give you plenty of exercise, but if you want something quicker (no need for
-Eclipse or the like), you can also go to [http://codingbat.com/java.](http://codingbat.com/java)
-
 ### Compilation
 
 Hopefully you have heard the word 'compile' or 'compiling' when it comes to computer programming. 
@@ -40,7 +33,17 @@ more like
 0101000101001001000010100100000000010100010010100100000010010011110010
 1100010101010001010000100000000000000000110000000000000111111001001001
 ```
-i.e. it is something that cannot understand
+i.e. it is something that we cannot understand. The file containing the code that you write is what we call
+the **source code**. The compilation process creates a **new** file which is a translation of your 
+code, which we call the **executable** (or the binary). This process is hidden from you in Eclipse, so
+you don't have to worry about it in COMP1010, but it's good to understand what's going on in the background.
+
+### Coding Exercises
+
+In this unit, you are expected to code, and learning how to code is like learning a new language,
+so the best way to learn coding is by doing it, a lot. 
+The practice package should give you plenty of exercise, but if you want something quicker (no need for
+Eclipse or the like), you can also go to [http://codingbat.com/java.](http://codingbat.com/java)
 
 ### Variables
 
