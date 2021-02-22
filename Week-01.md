@@ -60,9 +60,9 @@ int i;
 ```
 what is the value of `i`? If I just print it out, what happens?
 
-Eclipse is nice enough to let you know if you try to use a variable 
-Java is nice enough to assign the value 0 when you declare an integer (or 0.0 for a float), but this is 
-not something you can assume in other languages. 
+Java is nice enough to warn you from using a variable before you initialise it. It will even assign
+a default value when you declare a variable (e.g. 0 for integers, 0.0 for floats), which may make you
+wonder: why does Java do this when you can't use an uninitialised variable anyway?
 
 Here is another question: let's say that you assign 5 into `i` as before. Is it possible for you
 to set `i` to nothing? What is nothing anyway?
