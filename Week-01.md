@@ -1,6 +1,9 @@
-### CodingBat Java
+### Coding Exercises. 
 
-CodingBat is in my opinion the most valuable resource 
+In this unit, you are expected to code, and learning how to code is like learning a new language,
+so the best way to learn coding is by doing it, a lot. 
+The practice package should give you plenty of exercise, but if you want something quicker (no need for
+Eclipse or the like), you can also go to [http://codingbat.com/java.](http://codingbat.com/java)
 
 ### Compilation
 
