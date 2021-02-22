@@ -3,8 +3,9 @@
 1. Get Eclipse up and running
 2. Revise COMP1000 material (variables, loops, functions, arrays)
 3. Resources
-    - test
-    - two
+    - Workshop material: https://github.com/gaurav1780/comp1010practicalClassMaterial
+    - Lecture notes: https://software-technology.herokuapp.com/programming/transition_to_java.html
+    - COMP1000 revision: https://github.com/comp1010mq/comp1000_to_comp1010_transition_workshops
 
 ### Coding Exercises
 
