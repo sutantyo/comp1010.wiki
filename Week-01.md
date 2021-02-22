@@ -7,13 +7,11 @@ CodingBat is in my opinion the most valuable resource
 Hopefully you have heard the word 'compile' or 'compiling' when it comes to computer programming. 
 It is the process where your (mostly) English code is translated to a machine language that looks
 more like
-
 ```
-_move_if_noexcept_iteratorIiSt13move_iteratorIPiEET0_PT__ZNSt16allocator_traitsIS
-aISt6vectorIiSaIiEEEE7destroyIS2_EEvRS3_PT__ZSt19__relocate_object_aISt6vectorIiS
-aIiEES2_SaIS2_EEvPT_PT0_RT1__ZSt4copyISt13move_iteratorIPiES1_ET0_T_S4_S3__ZNSt6v
-ectorIiSaIiEE11_S_relocateEPiS2_S2_RS0__ZNSt12_Vector_baseIiSaIiEE12_Vector_implC
+0101000101001001000010100100000000010100010010100100000010010011110010
+1100010101010001010000100000000000000000110000000000000111111001001001
 ```
+i.e. it is something that cannot understand
 
 ### Variables
 
