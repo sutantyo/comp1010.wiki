@@ -3,8 +3,8 @@
 1. Get Eclipse up and running
 2. Revise COMP1000 material (variables, loops, functions, arrays)
 3. Resources
-  - test
-  - two
+    - test
+    - two
 
 ### Coding Exercises
 
