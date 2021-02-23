@@ -34,9 +34,14 @@ more like
 1100010101010001010000100000000000000000110000000000000111111001001001
 ```
 i.e. it is something that we cannot understand. The file containing the code that you write is what we call
-the **source code**. The compilation process creates a **new** file which is a translation of your 
+the **source code**. The compilation process creates **another** file which is a translation of your 
 code, which we call the **executable** (or the binary). This process is hidden from you in Eclipse, so
 you don't have to worry about it in COMP1010, but it's good to understand what's going on in the background.
+Gaurav gave a short demonstration of this during the lecture in the first week, so go check out the recording
+if you want to find out more.
+
+Again, the most important takeaway here is that, you must understand that there are going to be (at least) two files:
+one that you write yourself (the source code) and one that the compiler creates, to be run later (the executable). 
 
 ### Coding Exercises
 
@@ -67,6 +72,42 @@ wonder: why does Java do this when you can't use an uninitialised variable anywa
 Here is another question: let's say that you assign 5 into `i` as before. Is it possible for you
 to set `i` to nothing? What is nothing anyway?
 
+### The `=` sign
 
+Still related to variables, we know that we use the `=` sign to assign values to variables. 
+One thing you have to keep in mind is that `=` is done last, so when you see
+```
+int i = 7 * 3 + 5 / 2;
+```
+you can be sure that everything to the right of `=` will be performed first and then the end result will
+be placed in `i`. It may sound obvious, but it can get a bit tricky, as Gaurav pointed out in the
+weekly task:
+```
+float f = 7/2;
+```
+is NOT going to give you `f == 3.5`, why? Because everything on the right of the `=` sign will be performed
+first, as integers, and `7/2` is `3`. We therefore assign `3` to `f`, not `3.5`. 
+
+It can get a bit more tricky with more advanced notations like `+=` and `*=`. Hopefully you have seen them before:
+```
+i += 5;
+```
+is equivalent to
+```
+i = i + 1;
+```
+(ditto for `*=`, `-=`, and `/=`). I personally don't like using them. Anyway, imagine seeing something like
+```
+i += 5 * 7;
+```
+Do you know what the result will be? What about
+```
+i *= 5 + 7;
+```
+
+### Scope
+
+Finally, here is something that a lot of students seem to struggle with when they first start programming.
+Variables have a lifespan. They only exist within two curly brackets (`{` and `}`). 
 
 
