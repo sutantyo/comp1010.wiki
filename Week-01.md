@@ -26,6 +26,10 @@ public class Test {
 }
 ```
 
+At this point, you don't know what `public`, `class`, `static` and maybe `void` are, but we'll go through
+them in the coming weeks. You are going to spend a couple of weeks on introduction to classes, and then the
+rest of the semester is basically about you using classes. 
+
 ### Compilation
 
 Hopefully you have heard the word 'compile' or 'compiling' when it comes to computer programming. 
@@ -51,6 +55,10 @@ In this unit, you are expected to code, and learning how to code is like learnin
 so the best way to learn coding is by doing it, a lot. 
 The practice package should give you plenty of exercise, but if you want something quicker (no need for
 Eclipse or the like), you can also go to [http://codingbat.com/java.](http://codingbat.com/java)
+
+At this point, your focus is to familiarise yourself with coding again (after weeks of not doing anything). 
+You need to revise conditionals (if/else), loops, functions and arrays again, and actually be good at it,
+because we assume that you have done all these in COMP1000.
 
 ### Variables
 
@@ -110,6 +118,18 @@ i *= 5 + 7;
 ### Scope
 
 Finally, here is something that a lot of students seem to struggle with when they first start programming.
-Variables have a lifespan. They only exist within two curly brackets (`{` and `}`). 
-
-
+Variables have a 'lifespan' (so to speak). They only exist within two curly brackets (`{` and `}`). 
+If you have two functions:
+```
+public static void f1(){
+   int i;
+}
+```
+and 
+``` 
+public static void f2(){
+   int i;
+}
+```
+then the two `i` in those two different functions are different to each other. Why? Because they live in different
+scopes (different curly brackets). 
