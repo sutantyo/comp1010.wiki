@@ -1,6 +1,6 @@
 ### Goal of the Week:
 
-Word of the week: scope
+Word of the week: **scope**
 
 1. Get Eclipse up and running (Install Java JDK)
 2. Revise COMP1000 material (variables, loops, functions, arrays)
