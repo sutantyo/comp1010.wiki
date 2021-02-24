@@ -30,6 +30,25 @@ At this point, you don't know what `public`, `class`, `static` and maybe `void` 
 them in the coming weeks. You are going to spend a couple of weeks on introduction to classes, and then the
 rest of the semester is basically about you using classes. 
 
+All you need to know for now is that if you want to write a code, you have to put inside the main
+function (that's the whole `public static void main(String[] args`), you can write whatever you want
+between the two curly brackets, and it will be executed when you run the program.
+
+If you want to write another function, then you need to start with `public static` as well, e.g.
+
+```
+public class Test {
+  public static void main(String[] args){
+    anotherFunction(5);
+    System.out.println("Hello World!");
+  }
+
+  public static void anotherFunction(int input){
+    System.out.println(input);
+  }
+}
+```
+
 ### Compilation
 
 Hopefully you have heard the word 'compile' or 'compiling' when it comes to computer programming. 
@@ -132,4 +151,34 @@ public static void f2(){
 }
 ```
 then the two `i` in those two different functions are different to each other. Why? Because they live in different
-scopes (different curly brackets). 
+scopes (different curly brackets). You can even try writing this code:
+```
+public static void main(String args[]){
+  int i = 5;
+  { 
+     int j = 5;
+  }
+  System.out.println(i+j);
+}
+```
+and Java will complain that it doesn't know what `j` is. 
+
+Here is a simple example that a lot of students get wrong:
+```
+public class Test{
+
+  public static void main(String[] args){
+    int i = 1;
+    change(i);
+    System.out.println(i);
+  }
+
+  public static void change(int i){
+    i = 10;
+  }
+}
+```
+If you run the code, do you think you will get a 1 or a 10 as the output? Can you explain why?
+
+You should see 1 on the screen, because there are TWO different variables, both called `i`, but they live
+in different scopes. One is in the `main` function scope and the other in the `change` function scope. 
