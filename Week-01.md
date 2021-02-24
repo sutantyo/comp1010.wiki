@@ -182,3 +182,22 @@ If you run the code, do you think you will get a 1 or a 10 as the output? Can yo
 
 You should see 1 on the screen, because there are TWO different variables, both called `i`, but they live
 in different scopes. One is in the `main` function scope and the other in the `change` function scope. 
+You see, when we call the `change` function, it actually creates a new integer variable called `i`. This is
+the `i` that we change to 10, not the one in the `main` scope.
+
+Now, with arrays, things may be a bit different:
+```
+public class Test{
+
+  public static void main(String[] args){
+    int a = {1,2,3,4,5};
+    change(a);
+    System.out.println(a[0]);
+  }
+
+  public static void change(int[] a){
+    a[0] = 10;
+  }
+}
+```
+Give this a run and see what happens. We'll go through this next week.
