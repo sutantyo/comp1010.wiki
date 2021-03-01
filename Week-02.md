@@ -32,3 +32,7 @@ references. Hopefully you remember from last week that whenever we declare a var
 will only make one 'box' for it. 
 
 We'll also talk about primitive data types and non-primitive data types. 
+
+### Understanding Java program
+
+We'll discuss what `public static void main(String[] args)` really mean, with examples. 
