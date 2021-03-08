@@ -28,7 +28,9 @@ while postcondition is what we promise to deliver at the end of the function.
 ### Making good test cases
 
 My approach:
-* always start with a standard input
+* always start with a standard case where the answer is easy to figure out
+* what happens if there is no answer, e.g. find all even integers in an array, but there is none 
+* what happens if you have a funny/wrong input, e.g. an empty array
 * think of inputs that WON'T give an answer, e.g. if we write a program to find the maximum value in an array, then 
   what if all the entries are the same? what about square root of a negative number?
 * think about harder corner cases (there is a proper definition of corner case and edge case, but I don't think you need
