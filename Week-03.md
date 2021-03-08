@@ -19,6 +19,7 @@ and this really is just about giving names to things that you've seen, or will s
     - will briefly explain exception in class
     - examples: divide by 0, array out of bounds, null pointer exception
 * Logical errors
+    - think about the inputs you get
  
 ### Pre and post condition
 
