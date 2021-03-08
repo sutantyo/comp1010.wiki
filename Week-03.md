@@ -11,5 +11,5 @@ or practical worksheet, then these are not assessable. Also, you'll eventually m
 because you'll see them again and again. I don't like it when students memorise things in my class, 
 and this really is just about giving names to things that you've seen, or will see.
 
-1. Syntax errors
+#### Syntax errors
     - when you type
