@@ -28,7 +28,7 @@ public class Test{
 ```
 
 We'll spend some time playing around with arrays, until hopefully you get used to the idea of
-references. Hopefully you remember from last week that whenever we declare a variable, Java
-will only make one 'box' for it. 
+references. Remember from last week that whenever we declare a variable, Java
+will only make one 'box' for it --- that is going to be a bit important.
 
 We'll also talk about primitive data types and non-primitive data types. 
